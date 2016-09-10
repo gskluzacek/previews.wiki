@@ -1,0 +1,1 @@
+The [initial project structure](http://docs.python-guide.org/en/latest/writing/structure/) was taken from the [The Hitchhiker's Guide to Python](http://docs.python-guide.org/en/latest/).
