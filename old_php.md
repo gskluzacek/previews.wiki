@@ -11,7 +11,7 @@ Finally, the two sets of data are joined together and produces a report with the
 
 The interesting part of this is the code that fetches & parses the Title index from the web site. The php code used curl_exec() to fetch the web page and regular expressions to parse out the data.
 
-To rewrite this code in Python, I want to use the [Request](http://docs.python-requests.org/en/latest/) module to fetch the web page and instead of relying exclusively on regex to parse the data, I'd like to use XPATH, as after all, HTML is just XML... so I want to use the [lxml](http://lxml.de) module.
+To rewrite this code in Python, I want to use the [Request](http://docs.python-requests.org/en/latest/) module to fetch the web page and instead of relying exclusively on regex to parse the data, I'd like to use [XPATH](http://www.w3schools.com/xsl/xpath_intro.asp), as after all, HTML is just XML... so I want to use the [lxml](http://lxml.de) module.
 
 #### some prototyping in Python
 
@@ -46,4 +46,3 @@ To rewrite this code in Python, I want to use the [Request](http://docs.python-r
     # now print out the collected 
     for ndx, td1 in enumerate(tds_collected, 1):
       print("%s: %s" % (ndx, etree.tostring(td1)))
-
