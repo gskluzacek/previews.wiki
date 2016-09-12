@@ -35,15 +35,15 @@ To rewrite this code in Python, I want to use the [Request](http://docs.python-r
     for tr in trs:
       if tr.tag == 'tr':
         # get the 1st child tag of the <tr> tag
-        trs_collected.append(tr[0])
+        tds_collected.append(tr[0])
       else:
         tbody = tr
         # loop through all the <tr> tags in the <tbody> tag
         for tr in body:
           # again, get just the <td> tag (first child) of the <tr> tag
-          trs_collected.append(tr[0])
+          tds_collected.append(tr[0])
     
     # now print out the collected 
-    for ndx, td1 in enumerate(trs_collected, 1):
+    for ndx, td1 in enumerate(tds_collected, 1):
       print("%s: %s" % (ndx, etree.tostring(td1)))
 
