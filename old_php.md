@@ -39,7 +39,7 @@ To rewrite this code in Python, I want to use the [Request](http://docs.python-r
       else:
         tbody = tr
         # loop through all the <tr> tags in the <tbody> tag
-        for tr in body:
+        for tr in tbody:
           # again, get just the <td> tag (first child) of the <tr> tag
           tds_collected.append(tr[0])
     
